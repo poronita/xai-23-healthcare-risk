@@ -1,0 +1,32 @@
+[
+  {
+    "feature": "age",
+    "built_in_effect": 1.0,
+    "permutation_importance": 0.0439
+  },
+  {
+    "feature": "smoker",
+    "built_in_effect": 0.9,
+    "permutation_importance": 0.0437
+  },
+  {
+    "feature": "systolic_bp",
+    "built_in_effect": 0.7,
+    "permutation_importance": 0.0198
+  },
+  {
+    "feature": "bmi",
+    "built_in_effect": 0.4,
+    "permutation_importance": 0.0078
+  },
+  {
+    "feature": "shoe_size",
+    "built_in_effect": 0.0,
+    "permutation_importance": 0.0004
+  },
+  {
+    "feature": "birth_month",
+    "built_in_effect": 0.0,
+    "permutation_importance": -0.0002
+  }
+]

@@ -1,0 +1,7 @@
+feature,built_in_effect,permutation_importance
+age,1.0,0.0439
+smoker,0.9,0.0437
+systolic_bp,0.7,0.0198
+bmi,0.4,0.0078
+shoe_size,0.0,0.0004
+birth_month,0.0,-0.0002
